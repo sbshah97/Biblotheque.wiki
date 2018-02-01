@@ -8,25 +8,29 @@
     - Phase 2
     - Phase 3
     - Weekly plan
-        - Community bonding period (May 4 - May 29)
-        - Week - 1 (May 30 - June 5)
-        - Week - 2 (June 6 - June 12)
-        - Week - 3 (June 13 - June 19)
-        - Week - 4 (June 20 - June 26)
-        - Week - 5 (June 27 - July 3)
-        - Week - 6 (July 4 - July 10)
-        - Week - 7 (July 11 - July 17)
-        - Week - 8 (July 18 - July 24)
+        - Initial Project Planning (Jan 1 - Jan 14)
+        - Week - 1 (Jan 15 - Jan 21)
+        - Week - 2 (Jan 22 - Jan 28)
+        - Week - 3 (Jan 29 - Feb 4)
+        - Week - 4 (Feb 5 - Feb 11)
+        - Week - 5 (Feb 12 - Feb 18)
+        - Week - 6 (Feb 19 - Feb 25)
+        - Week - 7 (Feb 26 - March 4)
+        - Week - 8 (March 5 - March 11)
+        - Week - 9 (March 12 - March 18)
+        - Week - 10 (March 19 - March 26)
     - Weekly Progress
-        - Week 1 (May 30 - June 5)
-        - Week 2 (June 6 - June 12)
-        - Week 3 (June 13 - June 19)
-        - Week 4 (June 20 - June 26)
-        - Week 5 (June 27 - July 3)
-        - Week 6 (July 4 - July 10)
-        - Week 7 (July 11 - July 17)
-        - Week 8 (July 18 - July 24)
-4. GSoC Project Summary
+        - Week - 1 (Jan 15 - Jan 21)
+        - Week - 2 (Jan 22 - Jan 28)
+        - Week - 3 (Jan 29 - Feb 4)
+        - Week - 4 (Feb 5 - Feb 11)
+        - Week - 5 (Feb 12 - Feb 18)
+        - Week - 6 (Feb 19 - Feb 25)
+        - Week - 7 (Feb 26 - March 4)
+        - Week - 8 (March 5 - March 11)
+        - Week - 9 (March 12 - March 18)
+        - Week - 10 (March 19 - March 26)
+4. Project Summary
     - Deliverables
         - Link to Phase 1 tasks
         - Link to Phase 2 tasks
@@ -35,3 +39,4 @@
     - Commit History
         - Future Enhancements
 5. Software Requirement Specification (SRS)
+6. Database Design

@@ -2,28 +2,29 @@
 
 ## Link to Phase 1 tasks
 
-Patch for DCTCP : https://codereview.appspot.com/322140043
+Version Phase 1 : <Link to Github Version attached>
 
-As a part of this phase, I have implemented Data Center TCP (DCTCP) in ns-3 and documented its functionality. A test suite and example program are also developed.
+As a part of this phase, I have implemented ....
 
 ## Link to Phase 2 tasks
 
-Patch for BCube and Fat-Tree Topology helpers with NetAnimator support : https://codereview.appspot.com/326110043
+Version Phase 2: <Link to Github Version attached>
 
-As a part of this phase, I have implemented BCube and Fat Tree topology helpers in ns-3 and documented their functionality. An example program for each helper with NetAnim support is also developed.
+As a part of this phase, I have implemented ....
 
 ## Link to Phase 3 tasks
 
-Patch for PiSquareQueueDisc with Coupled AQM Support : https://codereview.appspot.com/328360043
-Patch for DualQCoupledPiSquareQueueDisc : https://codereview.appspot.com/328370043
+Version Phase 3: <Link to Github Version attached>
 
-As a part of this phase, I have provided CoupledAQM support for PiSquareQueueDisc and also implemented a new AQM called DualQCoupledPiSquareQueueDisc. The patches consist of model, example, test-suite and documentation.
+As a part of this phase, I have implemented ....
 
 ## Final project code
 
 Github Link : https://github.com/salman-bhai/
 
 ## Commit History
+
+...
 
 ## Future Enhancements
 

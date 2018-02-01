@@ -7,34 +7,35 @@ IT Department, NITK Surathkal,
 31/12/2017.
 
 Submitted in partial fulfillment of the requirements of IT350
-~~~~~
+~~~~~
 
 ## Table of Contents
-Table of Contents    ii
-Revision History    ii
-1.    Introduction………………………………………………………………………………………….2-3
-1.1  Purpose………………………………………………...……………………………………………………. 2
-1.2    Document Conventions ………………………………......……………………………………………… 2
-1.3    Intended Audience and Reading Suggestions..………………………………………………….. 2
-1.4    Product Scope..……………………………………………………………………………………………….. 3
-1.5    References …………………………………………………....……………………………………………. 3
-2.    Overall Description ……………………………………………………………………………….. 4-6
-2.1    Product Perspective ..…………………………………………………………………………………... 4
-2.2    Product Functions ..……………………………………………………………………………………… 4
-2.3    User Classes and Characteristics ……………………………………………………………………. 4
-2.4    Operating Environment ………………………………………………………………………………... 5
-2.5    Design and Implementation Constraints …………………………………………………………. 5
-2.6    User Documentation     ……………………………………………………………………………………. 5
-2.7    Assumptions and Dependencies ……………………………………………………………………. 6
-3.    External Interface Requirements ...………………………………………………………………….. 7-8
-3.1    User Interfaces...………………………………………………………………………………………………... 7
-3.2    Hardware Interfaces    ...……………………………………………………………………………………….. 7
-3.3    Software Interfaces …………………….....………………………………………………………………….. 7
-3.4    Communications Interfaces ...…………………………………………………………………………….. 8
-4.    Other Nonfunctional Requirements …………………………………………………….. 9-11
-4.1    Performance Requirements    ...……………………………………………………………………………. 9
-4.2    Safety Requirements    ...………………………………………………………………………………………. 9
-4.3    Software Quality Attributes    ...………………………………………………………………………….10-11
+
+1.  Introduction
+-   Purpose
+-   Document Conventions
+-   Intended Audience and Reading Suggestions
+-   Product Scope
+-   References
+2.  Overall Description
+-   Product Perspective
+-   Product Functions
+-   User Classes and Characteristics
+-   Operating Environment
+-   Design and Implementation Constraints
+-   User Documentation
+-   Assumptions and Dependencies
+3.   External Interface Requirements
+-    User Interfaces
+-    Hardware Interfaces
+-    Software Interfaces
+-    Communications Interfaces
+4.   Other Nonfunctional Requirements
+-    Performance Requirements
+-    Safety Requirements
+-    Software Quality Attributes
+
+## Version Changes
 
 | Name             | Date         | Reason For Changes | Version |
 |------------------|--------------|--------------------|---------|
