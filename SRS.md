@@ -1,13 +1,13 @@
 # Software Requirements Specification for Library Management System
 
-```
+~~~~~
 Version 1.0 approved,
 Prepared by Salman Shah,
 IT Department, NITK Surathkal,
 31/12/2017.
 
 Submitted in partial fulfillment of the requirements of IT350
-```
+~~~~~
 
 ## Table of Contents
 Table of Contents    ii
