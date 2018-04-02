@@ -21,13 +21,13 @@ Raksha Ma'am
 
 # Technical Details
 
-Full Technology Stack used in Rails 5 is as follows:
+Full Technology Stack used in Rails 4 is as follows:
 
 ## Technologies Used
 
 * Language : Ruby
 
-* Web Framework: Rails 5 
+* Web Framework: Rails 4
 
 * Database : MySQL
 

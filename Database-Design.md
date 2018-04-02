@@ -4,6 +4,8 @@
 
 This particular Library Management System is intended to automate a lot of user activities. It also helps the librarian maintain a comprehensive list of items that are to be put up on the Library Website.
 
+As of now we are currently using MySQL, the world's largest open-source Database Management System. We plan to use PostgreSQL, preferably at a later stage.
+
 ## Tables
 
 * users
@@ -50,27 +52,27 @@ This particular Library Management System is intended to automate a lot of user 
 |----------------------|----------|
 | **borrower_id**      |INT       |
 | book_id              |INT       | 
-| borrowed_from        |INT       | 
-| borrowed_to          |INT       | 
-| actual_return_date   |INT       | 
-| issued_by            |INT       | 
+| borrowed_from        |DATETIME  | 
+| borrowed_to          |DATETIME  | 
+| actual_return_date   |DATETIME  | 
+| issued_by            |INT       | -> User ID of Issuer (Library Staff) 
 
 ## 4. Category Details 
 | Attribute            | Datatype   |
 |----------------------|------------|
-| **category_id**      |INT         |
-| category_name        |VARCHAR(255)| 
+| **id**		       |INT         |
+| name        		   |VARCHAR(255)| 
 
 ## 5. Binding Details
 
 | Attribute            | Datatype   |
 |----------------------|------------|
-| **binding_id**       |INT         |
-| binding_name         |VARCHAR(255)| 
+| **id**       		   |INT         |
+| name         		   |VARCHAR(255)| 
 
 ## 6. Shelf Details
 
 | Attribute            | Datatype |
 |----------------------|----------|
-| **shelf_id**         |INT       |
+| **id**         	   |INT       |
 | address              |TEXT      | 
